@@ -39,7 +39,10 @@ La canción que escogimos para reproducir es la siguiente:
 ![image](https://user-images.githubusercontent.com/99905630/155586695-a47be783-c3dd-45a1-82a0-439ecc0c0e7e.png)
 
 ## Esquemático de conexiones en físico
-
+![WhatsApp Image 2022-06-06 at 12 25 55 PM](https://user-images.githubusercontent.com/99905630/172213194-897d25db-fa71-4b14-a502-b965d986d108.jpeg)
+![WhatsApp Image 2022-06-06 at 12 25 55 PM (1)](https://user-images.githubusercontent.com/99905630/172213208-fdd74c02-ccf4-49b1-831d-297570728bb5.jpeg)
+![WhatsApp Image 2022-06-06 at 12 25 55 PM (2)](https://user-images.githubusercontent.com/99905630/172213221-d7f4053f-770b-4a63-8bf4-9e15da50e18c.jpeg)
+![WhatsApp Image 2022-06-06 at 12 25 55 PM (3)](https://user-images.githubusercontent.com/99905630/172213232-8d25806c-1eb1-42db-926f-90e448793c80.jpeg)
 
 ### Video
-
+https://youtu.be/lfxnhN-M7vs 
